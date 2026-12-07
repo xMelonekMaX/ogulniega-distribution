@@ -150,7 +150,7 @@
     },
     {
       "name": "26.4-sodium",
-      "minecraft_version": "26.4-snapshot-8",
+      "minecraft_version": "26.4-rc-2",
       "fabric_version": "0.20.1",
       "jvm_args": ["-Dfabric.addMods=mods/26.4-sodium"]
     }
