@@ -149,10 +149,10 @@
       "jvm_args": ["-Dfabric.addMods=mods/26.3-sodium"]
     },
     {
-      "name": "26.4-sodium",
-      "minecraft_version": "26.4",
+      "name": "26.4.1-sodium",
+      "minecraft_version": "26.4.1",
       "fabric_version": "0.20.1",
-      "jvm_args": ["-Dfabric.addMods=mods/26.4-sodium"]
+      "jvm_args": ["-Dfabric.addMods=mods/26.4.1-sodium"]
     }
   ],
   "latest_launcher_version": "0.0.15",
