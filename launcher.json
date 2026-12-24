@@ -155,7 +155,7 @@
       "jvm_args": ["-Dfabric.addMods=mods/26.4.1-sodium"]
     }
   ],
-  "latest_launcher_version": "0.0.15",
+  "latest_launcher_version": "0.0.17",
   "minimum_launcher_version": "0.0.15",
   "notices": [
     {
